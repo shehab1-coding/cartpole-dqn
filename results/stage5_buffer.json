@@ -1,0 +1,128 @@
+[
+  {
+    "architecture": "Shallow",
+    "lr": 0.001,
+    "hidden_dim": 128,
+    "buffer_capacity": 1000,
+    "loss": "huber",
+    "epsilon_tau": 100.0,
+    "double_dqn": false,
+    "episodes": 150,
+    "best_eval": 219.0,
+    "best_eval_episode": 149,
+    "final_train_mean20": 122.0,
+    "test_mean": 250.6,
+    "test_solved_rate": 0.0,
+    "wall_seconds": 7.2,
+    "eval_curve": [
+      [
+        0,
+        13.8
+      ],
+      [
+        37,
+        86.8
+      ],
+      [
+        74,
+        177.0
+      ],
+      [
+        111,
+        130.2
+      ],
+      [
+        148,
+        151.0
+      ],
+      [
+        149,
+        219.0
+      ]
+    ]
+  },
+  {
+    "architecture": "Shallow",
+    "lr": 0.001,
+    "hidden_dim": 128,
+    "buffer_capacity": 10000,
+    "loss": "huber",
+    "epsilon_tau": 100.0,
+    "double_dqn": false,
+    "episodes": 150,
+    "best_eval": 206.6,
+    "best_eval_episode": 74,
+    "final_train_mean20": 67.7,
+    "test_mean": 190.2,
+    "test_solved_rate": 0.0,
+    "wall_seconds": 7.6,
+    "eval_curve": [
+      [
+        0,
+        8.6
+      ],
+      [
+        37,
+        35.2
+      ],
+      [
+        74,
+        206.6
+      ],
+      [
+        111,
+        137.6
+      ],
+      [
+        148,
+        109.4
+      ],
+      [
+        149,
+        112.4
+      ]
+    ]
+  },
+  {
+    "architecture": "Shallow",
+    "lr": 0.001,
+    "hidden_dim": 128,
+    "buffer_capacity": 50000,
+    "loss": "huber",
+    "epsilon_tau": 100.0,
+    "double_dqn": false,
+    "episodes": 150,
+    "best_eval": 151.0,
+    "best_eval_episode": 74,
+    "final_train_mean20": 71.8,
+    "test_mean": 166.9,
+    "test_solved_rate": 0.0,
+    "wall_seconds": 6.5,
+    "eval_curve": [
+      [
+        0,
+        8.8
+      ],
+      [
+        37,
+        9.0
+      ],
+      [
+        74,
+        151.0
+      ],
+      [
+        111,
+        101.4
+      ],
+      [
+        148,
+        104.2
+      ],
+      [
+        149,
+        102.8
+      ]
+    ]
+  }
+]

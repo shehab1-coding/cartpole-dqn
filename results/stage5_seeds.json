@@ -1,0 +1,40 @@
+{
+  "config_note": "Baseline configuration from src/config.py defaults (episodes, lr, buffer, loss, epsilon schedule identical). Only the seed field changes between runs.",
+  "runs": [
+    {
+      "seed": 0,
+      "episodes": 500,
+      "best_validation": 500.0,
+      "best_validation_episode": 450,
+      "test_mean_100": 500.0,
+      "test_solved_rate": 1.0,
+      "wall_seconds": 35.6,
+      "note": "seed 0 is the main baseline run"
+    },
+    {
+      "seed": 3,
+      "episodes": 500,
+      "best_validation": 500.0,
+      "best_validation_episode": 400,
+      "test_mean_100": 487.6,
+      "test_solved_rate": 0.92,
+      "wall_seconds": 51.0
+    },
+    {
+      "seed": 7,
+      "episodes": 500,
+      "best_validation": 299.0,
+      "best_validation_episode": 499,
+      "test_mean_100": 347.0,
+      "test_solved_rate": 0.1,
+      "wall_seconds": 30.8
+    }
+  ],
+  "summary": {
+    "n": 3,
+    "mean": 444.9,
+    "min": 347.0,
+    "max": 500.0,
+    "spread": 153.0
+  }
+}
