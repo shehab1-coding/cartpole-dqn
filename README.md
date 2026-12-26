@@ -1,5 +1,7 @@
 # The Curious CartPole — Deep Q-Learning on CartPole-v1
 
+**Project page:** https://shehab1-coding.github.io/cartpole-dqn/ (result and how to run it locally)
+
 Course project for **Computational Cognitive Science, Fall 2026** (Prof. Alaa E. Abdel-Hakim).
 A DQN agent that learns to balance the CartPole, built in the five stages of the brief,
 with real training runs, held-out evaluation, figures and a report.

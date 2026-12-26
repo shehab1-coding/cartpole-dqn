@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Curious CartPole — DQN</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1a1a2e}h1{font-size:2rem}code{background:#f0f0f5;padding:2px 6px;border-radius:4px}pre{background:#f0f0f5;padding:14px;border-radius:8px;overflow:auto}.note{background:#fff8e1;padding:12px 16px;border-radius:8px}</style></head><body>
+<h1>The Curious CartPole — Deep Q-Learning on CartPole-v1</h1>
+<p>A Deep Q-Network agent that learns to balance the CartPole through trial and error, built in five stages with real training runs and held-out evaluation.</p>
+<h2>Result</h2>
+<p>The trained agent reaches the maximum <strong>500 steps</strong> on CartPole-v1, averaged over 100 fresh evaluation episodes.</p>
+<h2>Try it locally</h2>
+<p class="note">There is no hosted interactive demo — training and evaluation run on your machine, and every figure and number is produced by the run script.</p>
+<pre>python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+python scripts/run_all.py --quick   # ~2 min smoke run
+python scripts/run_all.py           # full run</pre>
+<p>Code, report and result summaries are in the <a href="https://github.com/shehab1-coding/cartpole-dqn">GitHub repository</a>.</p>
+</body></html>
